@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "topic": "Deployment",
+    "content": "Vercel allows you to host both frontend and backend in one Next.js project."
+  },
+  {
+    "id": 2,
+    "topic": "AI",
+    "content": "RAG stands for Retrieval-Augmented Generation."
+  }
+]
